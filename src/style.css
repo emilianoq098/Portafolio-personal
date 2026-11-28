@@ -565,13 +565,17 @@ textarea {
   max-height: 200px;
 }
 
-.blog-card details::before {
-  content: "Leer descripción:";
+.blog-expand summary {
   color: var(--acid);
   font-weight: bold;
   cursor: pointer;
   display: inline-block;
   margin-bottom: 8px;
+  list-style: none;
+}
+
+.blog-expand summary::-webkit-details-marker {
+  display: none;
 }
 
 .blog-card details::after {
